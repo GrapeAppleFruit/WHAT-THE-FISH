@@ -1,0 +1,172 @@
+[gd_scene format=3 uid="uid://dskldjbrbd0n4"]
+
+[ext_resource type="Script" uid="uid://di5wsxceikojm" path="res://Scenes/Settings/settings.gd" id="1_ytwd3"]
+[ext_resource type="Texture2D" uid="uid://bidljrs0i0ntt" path="res://assets/clownfish.png" id="2_dm7qj"]
+
+[node name="Settings" type="Control" unique_id=125020133]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ytwd3")
+
+[node name="Main Menu" type="Button" parent="." unique_id=1740064639]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 28.0
+offset_right = 247.0
+offset_bottom = 124.0
+theme_override_font_sizes/font_size = 32
+text = "<- Back"
+
+[node name="Settings Label" type="Label" parent="." unique_id=1784354320]
+layout_mode = 0
+offset_left = 388.0
+offset_top = 30.0
+offset_right = 761.0
+offset_bottom = 118.0
+theme_override_font_sizes/font_size = 62
+text = "Settings"
+
+[node name="Clownfish" type="Sprite2D" parent="." unique_id=472615563]
+position = Vector2(701, 76)
+texture = ExtResource("2_dm7qj")
+
+[node name="Audio Mixer" type="Control" parent="." unique_id=1191847696]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="mast_aud_slide" type="HSlider" parent="Audio Mixer" unique_id=1309212823]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 295.0
+offset_right = 184.0
+offset_bottom = 395.0
+scale = Vector2(2, 2)
+step = 10.0
+value = 100.0
+rounded = true
+
+[node name="mast_aud_lab" type="Label" parent="Audio Mixer" unique_id=1800445057]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 318.0
+offset_right = 321.0
+offset_bottom = 363.0
+theme_override_font_sizes/font_size = 32
+text = "Master Audio: 100"
+
+[node name="sfx_aud_slide" type="HSlider" parent="Audio Mixer" unique_id=1361721530]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 455.0
+offset_right = 184.0
+offset_bottom = 555.0
+scale = Vector2(2, 2)
+step = 10.0
+value = 100.0
+rounded = true
+
+[node name="sfx_aud_lab" type="Label" parent="Audio Mixer" unique_id=1478292868]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 478.0
+offset_right = 334.0
+offset_bottom = 523.0
+theme_override_font_sizes/font_size = 32
+text = "SFX Audio: 100"
+
+[node name="music_aud_slide" type="HSlider" parent="Audio Mixer" unique_id=675631357]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 616.0
+offset_right = 184.0
+offset_bottom = 716.0
+scale = Vector2(2, 2)
+step = 10.0
+value = 100.0
+rounded = true
+
+[node name="music_aud_lab" type="Label" parent="Audio Mixer" unique_id=192343193]
+layout_mode = 0
+offset_left = 55.0
+offset_top = 639.0
+offset_right = 334.0
+offset_bottom = 684.0
+theme_override_font_sizes/font_size = 32
+text = "Music Audio: 100"
+
+[node name="Audio Mixer Label" type="Label" parent="Audio Mixer" unique_id=84248951]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 222.0
+offset_right = 412.0
+offset_bottom = 310.0
+theme_override_font_sizes/font_size = 50
+text = "Audio Mixer"
+
+[node name="Graphics" type="Control" parent="." unique_id=1163830077]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Graphics Label" type="Label" parent="Graphics" unique_id=704618104]
+layout_mode = 0
+offset_left = 511.0
+offset_top = 222.0
+offset_right = 884.0
+offset_bottom = 310.0
+theme_override_font_sizes/font_size = 50
+text = "Graphics"
+
+[node name="fps_cap_label" type="Label" parent="Graphics" unique_id=1376535045]
+layout_mode = 0
+offset_left = 483.0
+offset_top = 318.0
+offset_right = 613.0
+offset_bottom = 363.0
+theme_override_font_sizes/font_size = 32
+text = "FPS Cap:"
+
+[node name="FPS Buttons" type="Control" parent="Graphics" unique_id=1122674073]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="FPS Back" type="Button" parent="Graphics/FPS Buttons" unique_id=1796415791]
+layout_mode = 0
+offset_left = 628.0
+offset_top = 317.0
+offset_right = 654.0
+offset_bottom = 370.0
+theme_override_font_sizes/font_size = 32
+text = "<"
+
+[node name="FPS Forward" type="Button" parent="Graphics/FPS Buttons" unique_id=101653064]
+layout_mode = 0
+offset_left = 734.0
+offset_top = 317.0
+offset_right = 760.0
+offset_bottom = 370.0
+theme_override_font_sizes/font_size = 32
+text = ">"
+
+[node name="FPS Label" type="Label" parent="Graphics/FPS Buttons" unique_id=534795145]
+layout_mode = 0
+offset_left = 663.0
+offset_top = 318.0
+offset_right = 725.0
+offset_bottom = 363.0
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Main Menu" to="." method="_on_main_menu_pressed"]
+[connection signal="value_changed" from="Audio Mixer/mast_aud_slide" to="." method="_on_mast_aud_slide_value_changed"]
+[connection signal="value_changed" from="Audio Mixer/sfx_aud_slide" to="." method="_on_sfx_aud_slide_value_changed"]
+[connection signal="value_changed" from="Audio Mixer/music_aud_slide" to="." method="_on_music_aud_slide_value_changed"]
+[connection signal="pressed" from="Graphics/FPS Buttons/FPS Back" to="." method="_on_fps_back_pressed"]
+[connection signal="pressed" from="Graphics/FPS Buttons/FPS Forward" to="." method="_on_fps_forward_pressed"]

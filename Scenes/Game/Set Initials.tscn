@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://biqu2uywjk2f8"]
+
+[ext_resource type="Script" uid="uid://d31k1mpl8peod" path="res://Scenes/Game/set_initials.gd" id="1_i284k"]
+
+[node name="SetInitials" type="Control" unique_id=1041837477]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i284k")
+
+[node name="Initials_Tedit" type="LineEdit" parent="." unique_id=449222712]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 410.0
+offset_right = 582.0
+offset_bottom = 470.0
+theme_override_font_sizes/font_size = 32
+placeholder_text = "JLR"
+alignment = 1
+
+[connection signal="text_changed" from="Initials_Tedit" to="." method="_on_initials_tedit_text_changed"]
+[connection signal="text_submitted" from="Initials_Tedit" to="." method="_on_initials_tedit_text_submitted"]

@@ -1,0 +1,182 @@
+[gd_scene format=3 uid="uid://cmbf186iata0w"]
+
+[ext_resource type="Script" uid="uid://d1c61qp2r50eq" path="res://Scenes/Menu/main_menu.gd" id="1_bkwd7"]
+[ext_resource type="Texture2D" uid="uid://bdtlxbjkweifl" path="res://assets/fish.png" id="2_tself"]
+[ext_resource type="Texture2D" uid="uid://cn2rm00ho72ax" path="res://assets/book.png" id="3_7jtkx"]
+
+[node name="Main Menu" type="Control" unique_id=1126515721]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bkwd7")
+
+[node name="Play" type="Button" parent="." unique_id=1234421062]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 287.0
+offset_right = 655.0
+offset_bottom = 353.0
+theme_override_font_sizes/font_size = 32
+text = "Play"
+
+[node name="Continue" type="Button" parent="." unique_id=2077782678]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 374.0
+offset_right = 655.0
+offset_bottom = 440.0
+theme_override_font_sizes/font_size = 32
+text = "Continue"
+
+[node name="Settings" type="Button" parent="." unique_id=606453255]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 457.0
+offset_right = 655.0
+offset_bottom = 523.0
+theme_override_font_sizes/font_size = 32
+text = "Settings"
+
+[node name="Quit" type="Button" parent="." unique_id=1187021638]
+layout_mode = 0
+offset_left = 410.0
+offset_top = 545.0
+offset_right = 655.0
+offset_bottom = 611.0
+theme_override_font_sizes/font_size = 32
+text = "Quit"
+
+[node name="high_scores" type="Label" parent="." unique_id=1355781306]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 188.0
+offset_right = 322.0
+offset_bottom = 255.0
+theme_override_font_sizes/font_size = 48
+text = "High Scores"
+
+[node name="underscore" type="Label" parent="." unique_id=809462526]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 199.0
+offset_right = 326.0
+offset_bottom = 266.0
+theme_override_font_sizes/font_size = 48
+text = "_____________"
+
+[node name="score_one" type="Label" parent="." unique_id=1089278632]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 259.0
+offset_right = 321.0
+offset_bottom = 326.0
+theme_override_font_sizes/font_size = 48
+text = "#2000"
+horizontal_alignment = 1
+
+[node name="score_two" type="Label" parent="." unique_id=170405237]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 314.0
+offset_right = 321.0
+offset_bottom = 381.0
+theme_override_font_sizes/font_size = 48
+text = "#1560"
+horizontal_alignment = 1
+
+[node name="score_three" type="Label" parent="." unique_id=1818709637]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 366.0
+offset_right = 321.0
+offset_bottom = 433.0
+theme_override_font_sizes/font_size = 48
+text = "#1340"
+horizontal_alignment = 1
+
+[node name="score_four" type="Label" parent="." unique_id=785229057]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 420.0
+offset_right = 323.0
+offset_bottom = 487.0
+theme_override_font_sizes/font_size = 48
+text = "#1000"
+horizontal_alignment = 1
+
+[node name="score_five" type="Label" parent="." unique_id=849854724]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 474.0
+offset_right = 323.0
+offset_bottom = 541.0
+theme_override_font_sizes/font_size = 48
+text = "#500"
+horizontal_alignment = 1
+
+[node name="what_the" type="Label" parent="." unique_id=1248271697]
+layout_mode = 0
+offset_left = 239.0
+offset_top = 46.0
+offset_right = 608.0
+offset_bottom = 147.0
+theme_override_font_sizes/font_size = 73
+text = "WHAT THE"
+
+[node name="Fish" type="Sprite2D" parent="." unique_id=1648203702]
+position = Vector2(696, 96)
+texture = ExtResource("2_tself")
+
+[node name="Label" type="Label" parent="." unique_id=531237544]
+layout_mode = 0
+offset_left = 783.0
+offset_top = 45.0
+offset_right = 856.0
+offset_bottom = 146.0
+theme_override_font_sizes/font_size = 73
+text = "!?!"
+
+[node name="boopedgames" type="LinkButton" parent="." unique_id=1580111061]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 783.0
+offset_right = 323.0
+offset_bottom = 828.0
+theme_override_font_sizes/font_size = 25
+text = "2025 Booped Games"
+underline = 1
+uri = "https://boopedgames.com"
+
+[node name="Fish-pedia" type="Control" parent="." unique_id=583761854]
+anchors_preset = 0
+offset_right = 101.0
+offset_bottom = 115.0
+
+[node name="Book" type="Sprite2D" parent="Fish-pedia" unique_id=365846552]
+position = Vector2(868, 724)
+texture = ExtResource("3_7jtkx")
+
+[node name="fish book label" type="Label" parent="Fish-pedia" unique_id=1248657412]
+layout_mode = 0
+offset_left = 793.0
+offset_top = 595.0
+offset_right = 941.0
+offset_bottom = 640.0
+theme_override_font_sizes/font_size = 32
+text = "Fishpedia"
+
+[node name="fish book button" type="Button" parent="Fish-pedia" unique_id=1005797112]
+layout_mode = 0
+offset_left = 772.0
+offset_top = 655.0
+offset_right = 961.0
+offset_bottom = 799.0
+flat = true
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Settings" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="Fish-pedia/fish book button" to="." method="_on_button_pressed"]

@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://bpsv4vpnrr820"]
+
+[ext_resource type="Script" uid="uid://dsvdgugmnw54m" path="res://Scenes/Game/game.gd" id="1_mv0hc"]
+
+[node name="Game" type="Node2D" unique_id=725493455]
+script = ExtResource("1_mv0hc")
+
+[node name="initials_label" type="Label" parent="." unique_id=1705064206]
+offset_left = 404.0
+offset_right = 459.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 32
+text = "000"
+uppercase = true
+
+[node name="score_label" type="Label" parent="." unique_id=475571268]
+offset_left = 493.0
+offset_right = 584.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 32
+text = "00000"
+uppercase = true
+
+[node name="Debug Nodes" type="Control" parent="." unique_id=1944268699]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="fps_label" type="Label" parent="Debug Nodes" unique_id=1973281541]
+layout_mode = 0
+offset_top = 46.0
+offset_right = 55.0
+offset_bottom = 91.0
+theme_override_font_sizes/font_size = 32
+text = "fps"
+
+[node name="End Game" type="Button" parent="Debug Nodes" unique_id=221148780]
+layout_mode = 0
+offset_top = 101.0
+offset_right = 165.0
+offset_bottom = 154.0
+theme_override_font_sizes/font_size = 32
+text = "End Game"
+
+[node name="Game Over Nodes" type="Control" parent="." unique_id=1148376408]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Game Over Label" type="Label" parent="Game Over Nodes" unique_id=1718671717]
+layout_mode = 0
+offset_left = 310.0
+offset_top = 318.99997
+offset_right = 676.0
+offset_bottom = 406.99997
+rotation = -0.16881849
+theme_override_font_sizes/font_size = 64
+text = "GAME OVER"
+
+[node name="Total Score" type="Label" parent="Game Over Nodes" unique_id=350791861]
+layout_mode = 0
+offset_left = 356.0
+offset_top = 401.0
+offset_right = 694.0
+offset_bottom = 468.0
+rotation = -0.16252773
+theme_override_font_sizes/font_size = 48
+text = "Total Score: 00"
+
+[connection signal="pressed" from="Debug Nodes/End Game" to="." method="_on_end_game_pressed"]
